@@ -1,0 +1,18 @@
+{
+  "name": "WhatsApp Web App",
+  "short_name": "WA Web",
+  "description": "Premium mobile web wrapper and PWA for WhatsApp Web.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#075E54",
+  "theme_color": "#075E54",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Web App",
+  "description": "A fully polished mobile-first PWA wrapper for WhatsApp Web, featuring offline caching, user session control, and intuitive reload actions.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
